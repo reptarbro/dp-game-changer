@@ -1,6 +1,6 @@
 # DP Game Changer
 
-A command-center app for promotional-products order entry, built in a single day of AI-assisted iteration. One page runs the intake workflow: a themed task board fed by real email patterns, plus a live KPI dashboard for the order-entry desk.
+A command-center app to track & monitor order entry, incoming email tasks, and meetings; built in a single day of AI-assisted iteration. One page runs the intake workflow: a themed task board fed by real email patterns, plus a live KPI dashboard for the order-entry desk.
 
 **This repo contains the demo build.** Every school, contact, order number, dollar amount, and email quote has been fictionalized. The production version runs privately against real Gmail and Google Calendar data.
 
